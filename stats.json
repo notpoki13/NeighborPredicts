@@ -1,8 +1,8 @@
 {
   "placeId": "86495471270335",
   "universeId": "7219849414",
-  "visits": 570,
-  "checkedAt": "2026-12-14T21:28:27Z",
+  "visits": 574,
+  "checkedAt": "2026-12-15T15:38:09Z",
   "source": "roblox",
   "history": [
     {
@@ -72,6 +72,10 @@
     {
       "visits": 570,
       "timestamp": "2026-12-14T21:28:27Z"
+    },
+    {
+      "visits": 574,
+      "timestamp": "2026-12-15T15:38:09Z"
     }
   ]
 }
